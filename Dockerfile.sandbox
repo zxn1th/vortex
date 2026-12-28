@@ -1,0 +1,12 @@
+FROM mcr.microsoft.com/playwright:v1.64.1-noble
+
+ENV PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
+WORKDIR /opt/vortex-dependencies
+COPY package.json package-lock.json ./
+RUN npm ci --include=dev
+
+COPY backend/scripts/vortex-sandbox-entrypoint.sh /usr/local/bin/vortex-sandbox-entrypoint
+RUN chmod 0555 /usr/local/bin/vortex-sandbox-entrypoint
+RUN groupadd --gid 10001 vortex && useradd --uid 10001 --gid vortex --no-create-home --home-dir /tmp/vortex-home vortex
+USER 10001:10001
+ENTRYPOINT ["/usr/local/bin/vortex-sandbox-entrypoint"]

@@ -1,0 +1,6 @@
+
+<workspace>/backend/vortex/fixture.ts
+  1:1  error  eval can be harmful  no-eval
+
+✖ 1 problem (1 error, 0 warnings)
+

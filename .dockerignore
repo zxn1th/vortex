@@ -1,0 +1,16 @@
+node_modules
+.next
+.git
+.vortex
+test-results
+playwright-report
+.env
+.env.*
+!.env.example
+.aws
+.codex
+frontend/.next
+frontend/out
+**/*.tsbuildinfo
+.DS_Store
+frontend/.next-*

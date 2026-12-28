@@ -1,0 +1,50 @@
+
+> test
+> node --import tsx --test backend/tests/*.test.ts
+
+✔ compressContext merges all system messages into one preserved contract (4.58378ms)
+✔ compressContext summarizes older turns and preserves recent messages whole within budget (4.263531ms)
+✔ compressContext refuses an oversized recent message instead of tail-slicing it (1.555131ms)
+✔ protected names include credential files, lockfile, constitution and security module (3.185886ms)
+✔ resolveSafeWorkspacePath rejects traversal, absolute paths, and protected targets (34.268249ms)
+✔ readWorkspaceFile reads inside the jail and refuses protected files (7.259486ms)
+✔ previewPatches validates unique search blocks and produces diffs without writing (11.56253ms)
+✔ applyPatches is atomic, snapshots originals, and rollbackSnapshot restores them (54.598932ms)
+✔ autonomy gate: ASSISTED and CRITICAL need human approval, AUTONOMOUS does not (6.947547ms)
+✔ autonomy gate: open clarification, empty stage, or already-applied batch blocks execution (0.398964ms)
+✔ requirements engine routes modes and halts on destructive or conflicting intent (7.831014ms)
+✔ quality engine scores gates from the latest evidence and gates delivery on the checklist (1.291352ms)
+✔ Ollama uses OLLAMA_NUM_CTX and returns prompt token usage (423.027351ms)
+✔ OpenAI-compatible usage records prompt and completion token counts (15.227957ms)
+✔ remote model requests are blocked when the request includes repository content (1.471456ms)
+✔ overview model usage totals normalize the aggregate query result (976.694526ms)
+✔ legacy local Ollama helper respects num_ctx and returns measured prompt usage (215.155004ms)
+✔ output compression strips ANSI, redacts secrets, and counts repeated lines (4.527991ms)
+✔ typecheck, lint, and test output keeps diagnostics and the final summary (3.546068ms)
+✔ golden compiler, linter, and Node test failures retain diagnostics and summary lines (28.51728ms)
+✔ ordinary output keeps its head and tail with an explicit range hint (3.181194ms)
+✔ fenced code blocks are kept whole or omitted whole when output is compressed (1.068812ms)
+✔ rankProjectPaths selects the health route for a health-route objective (28.628808ms)
+✔ rankProjectPaths prioritizes literal paths and files cited by retrieved memories (9.450954ms)
+✔ ReAct converts a write request into a reviewed diff without changing the workspace (1221.321019ms)
+✔ ReAct patch arguments reject deletions and unrecognized fields (5.442561ms)
+✔ ReAct reads large files as outlines and uses session references for unchanged re-reads (14.938701ms)
+✔ read cache returns stable session-scoped references for unchanged file content (3.891784ms)
+✔ changed content gets a new reference and remains isolated from the earlier snapshot (0.704648ms)
+✔ readFile supports ranges, outlines large files, unchanged refs, and explicit expansion (1135.22582ms)
+✔ redactSensitiveText masks provider tokens and key assignments (2.808363ms)
+✔ scanSource flags hardcoded secrets, unsafe execution, and raw SQL interpolation (2.390938ms)
+✔ scanSource does not flag safe patterns (1.319159ms)
+✔ scanWorkspaceSecurity walks a workspace, skips node_modules, and reports exit codes (107.7931ms)
+✔ estimateTokens is a replaceable conservative characters-per-four proxy (2.311213ms)
+✔ section allocations honor plan targets and never exceed the available budget (9.535565ms)
+✔ invalid section budgets are rejected (0.883008ms)
+✔ prompt budget reserves room for completion and is capped by the plan targets (0.679688ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4479.787305
